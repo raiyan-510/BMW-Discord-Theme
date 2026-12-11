@@ -195,7 +195,9 @@ body,
     radial-gradient(60% 50% at 100% 0%, rgba(158, 23, 56, 0.16), transparent 70%),
     linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.05) 45%, transparent 60%),
     radial-gradient(circle at 100% 100%, rgba(0, 0, 0, 0.55), transparent 65%),
-    linear-gradient(180deg, rgba(14, 18, 32, 0.3), rgba(8, 11, 22, 0.5));
+    linear-gradient(180deg, rgba(14, 18, 32, 0.3), rgba(8, 11, 22, 0.5)),
+    url("https://raw.githubusercontent.com/raiyan-510/BMW-Discord-Theme/main/BMW.png")
+      center center / cover no-repeat fixed;
   backdrop-filter: blur(var(--app-blur)) saturate(var(--lg-saturation))
     brightness(var(--lg-brightness));
   -webkit-backdrop-filter: blur(var(--app-blur)) saturate(var(--lg-saturation))
